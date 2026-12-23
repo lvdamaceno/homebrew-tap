@@ -1,8 +1,8 @@
 class Tokentide < Formula
   desc "Claude Code and Codex usage limits in one place"
   homepage "https://lvdamaceno.github.io/tokentide/"
-  url "https://github.com/lvdamaceno/tokentide/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "3d1e819cbc9fccffe4f05299a075902b2fb6721bda2b5138293f3bda1c00e71b"
+  url "https://github.com/lvdamaceno/tokentide/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "d155b5cbfaa454cb402208b87a3682cb3f33879b9e837f02dbb6289c95ae7c51"
   license "MIT"
 
   depends_on "python@3.13"
