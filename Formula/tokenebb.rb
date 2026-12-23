@@ -1,8 +1,8 @@
 class Tokenebb < Formula
   desc "Claude Code and Codex usage limits in one place"
   homepage "https://lvdamaceno.github.io/tokenebb/"
-  url "https://github.com/lvdamaceno/tokenebb/archive/refs/tags/v0.8.1.tar.gz"
-  sha256 "1d7504cc2bf7d29679378da9df9d398bda4312ad3bc4498efb6f4001851ca79a"
+  url "https://github.com/lvdamaceno/tokenebb/archive/refs/tags/v0.8.2.tar.gz"
+  sha256 "38166c23852805d6a1e4f6ec0560d8d7fa2ec57bbed3b7c0a383615c83f3af95"
   license "MIT"
 
   depends_on "python@3.13"
