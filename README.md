@@ -1,8 +1,8 @@
 # Homebrew tap
 
 ```sh
-brew install lvdamaceno/tap/tokentide
-tokentide install
+brew install lvdamaceno/tap/tokenebb
+tokenebb install
 ```
 
-See [Tokentide](https://github.com/lvdamaceno/tokentide).
+See [Tokenebb](https://github.com/lvdamaceno/tokenebb).
