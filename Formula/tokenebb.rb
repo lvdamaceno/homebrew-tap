@@ -1,14 +1,14 @@
 class Tokenebb < Formula
   desc "Claude Code and Codex usage limits in one place"
   homepage "https://lvdamaceno.github.io/tokenebb/"
-  url "https://github.com/lvdamaceno/tokenebb/archive/refs/tags/v0.8.2.tar.gz"
-  sha256 "38166c23852805d6a1e4f6ec0560d8d7fa2ec57bbed3b7c0a383615c83f3af95"
+  url "https://github.com/lvdamaceno/tokenebb/archive/refs/tags/v0.9.0.tar.gz"
+  sha256 "5ca2bcba17b57346238015fe0a054e857e5d1d59bab8547d4a266843bc4d3dce"
   license "MIT"
 
   depends_on "python@3.13"
 
   def install
-    libexec.install Dir["*.py"], "painel.html", "menubar"
+    libexec.install Dir["*.py"], "painel.html", "menubar", "skill"
     (bin/"tokenebb").write <<~SH
       #!/bin/sh
       exec "#{Formula["python@3.13"].opt_bin}/python3.13" "#{libexec}/tokenebb.py" "$@"
